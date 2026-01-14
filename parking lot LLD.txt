@@ -1,0 +1,36 @@
+parking lot LLD
+
+2 types 
+
+1. entry
+2. exit
+
+
+on entry 
+check 
+- type of vehicle (take entry of vehicle & check if space is their and proceed)
+- hrs it will be to charge
+
+3 type of vehicle
+2 wheeler
+3&4 wheeler
+large trucks
+
+amount to be paid (fee) depends on vehicle type
+2- wheelers 
+	1 hr 20/-
+	1 day 200/-
+
+3&4 -wheelers
+	1 hr 30/-
+	1 day 300/-
+
+large trucks
+	1 hr 50/-
+	1 day 500/-
+
+
+on exit 
+check is their paid the charges generated
+
+free that slot of vehcile
