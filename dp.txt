@@ -1,0 +1,3 @@
+factory pattern -> creation of object
+
+strategy pattern -> behaviour of object
